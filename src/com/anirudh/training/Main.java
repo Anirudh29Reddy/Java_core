@@ -267,7 +267,7 @@ public class Main {
 				return "Even";
 			}
 			else {
-				return "Odder";
+				return "Odd";
 			}
 		};
 		String dummynum = numcheck.check(20);
